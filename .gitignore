@@ -1,0 +1,10 @@
+# Claude files
+CLAUDE.md
+front-end-skills.md
+
+# Vite files
+node_modules
+
+# bun files
+bun.lock
+
